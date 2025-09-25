@@ -1,0 +1,100 @@
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f8f9fa;
+    padding-top: 90px; /* espaço para navbar fixa */
+    color: #333;
+}
+
+.navbar {
+    background-color: #fff !important;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    padding: 0.5rem 1rem;
+}
+.navbar-brand {
+    color: #ff4d6d !important;
+}
+.nav-pills .nav-link.active {
+    background-color: #ff4d6d !important;
+}
+
+#cart {
+    font-weight: bold;
+    color: #ff4d6d;
+}
+
+.carousel-img {
+    height: 350px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+.carousel-caption h5 {
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+.carousel-caption p {
+    font-size: 1rem;
+}
+
+.card {
+    border-radius: 15px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+.card-img-top {
+    height: 200px;
+    object-fit: cover;
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+}
+.card-title {
+    font-weight: bold;
+}
+.card-text {
+    font-size: 0.9rem;
+}
+
+.btn-success, .btn-primary, .btn-warning, .btn-info {
+    border-radius: 8px;
+}
+
+#range4 {
+    width: 100%;
+}
+
+.scrollspy-example {
+    max-height: 550px;
+    overflow-y: auto;
+    background-color: #fff;
+    padding: 1.5rem;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.alert {
+    border-radius: 12px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.offcanvas {
+    border-radius: 15px;
+}
+
+.toast {
+    border-radius: 12px;
+    background-color: #ff4d6d;
+    color: #fff;
+}
+.toast-header {
+    background-color: #ff6680;
+    color: #fff;
+}
+
+footer {
+    background-color: #fff;
+    box-shadow: 0 -4px 6px rgba(0,0,0,0.05);
+}
